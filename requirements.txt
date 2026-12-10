@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.45
+datasets>=2.19
+evaluate>=0.4
+scikit-learn>=1.3
+numpy>=1.24
+tqdm>=4.66
+opacus>=1.4
+nltk>=3.9
